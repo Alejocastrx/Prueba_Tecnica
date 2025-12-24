@@ -1,0 +1,12 @@
+# Entorno virtual y Python
+.venv/
+__pycache__/
+
+# Evitar subir los datos de entrada (MUY IMPORTANTE)
+data/*.parquet
+
+# Evitar subir los reportes generados
+outputs/*.csv
+
+# Configuración del editor
+.vscode/
